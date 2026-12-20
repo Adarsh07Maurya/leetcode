@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1791-richest-customer-wealth](https://github.com/Adarsh07Maurya/leetcode/tree/master/1791-richest-customer-wealth) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Adarsh07Maurya/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Adarsh07Maurya/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2256-minimum-average-difference](https://github.com/Adarsh07Maurya/leetcode/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Adarsh07Maurya/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2639-separate-the-digits-in-an-array](https://github.com/Adarsh07Maurya/leetcode/tree/master/2639-separate-the-digits-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Adarsh07Maurya/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -125,4 +126,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Adarsh07Maurya/leetcode/tree/master/0509-fibonacci-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Adarsh07Maurya/leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
